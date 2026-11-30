@@ -1,0 +1,145 @@
+body {
+    margin: 0;
+    padding: 36px 24px;
+    background: #f1f3f6;
+    color: #1e293b;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+h1,
+h2 {
+    max-width: 920px;
+    margin: 0 auto 16px;
+    text-align: left;
+    color: #1e293b;
+}
+
+h1 {
+    font-size: 25px;
+    font-weight: 650;
+}
+
+h2 {
+    font-size: 18px;
+}
+
+/* Form tambah dan edit ruangan */
+form {
+    max-width: 920px;
+    box-sizing: border-box;
+    margin: 20px auto;
+    background: #fff;
+    border: 1px solid #e5eaf1;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgb(15 23 42 / 5%);
+}
+
+label {
+    color: #334155;
+}
+
+input,
+select,
+textarea {
+    background: #fff;
+    border-color: #dbe2eb;
+    border-radius: 8px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #4357e9;
+    box-shadow: 0 0 0 3px rgb(67 87 233 / 15%);
+}
+
+button,
+input[type="submit"],
+.btn-tambah {
+    background: #4357e9;
+    color: #fff;
+    font-weight: 600;
+}
+
+button:hover,
+input[type="submit"]:hover,
+.btn-tambah:hover {
+    background: #3446cd;
+}
+
+/* Tabel data ruangan */
+table {
+    max-width: 920px;
+    margin: 20px auto;
+    border: 1px solid #e5eaf1;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgb(15 23 42 / 6%);
+}
+
+th,
+td {
+    border-right: 0;
+    border-bottom: 1px solid #edf0f4;
+    padding: 13px 16px;
+}
+
+th {
+    background: #f7f9fc;
+    color: #52637a;
+    text-align: left;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+td {
+    color: #334155;
+    font-size: 14px;
+}
+
+tbody tr:nth-child(even) {
+    background: #fff;
+}
+
+tbody tr:hover {
+    background: #f7f9ff;
+}
+
+th:last-child {
+    text-align: center;
+}
+
+td:last-child .edit,
+td:last-child .hapus {
+    padding: 6px 10px;
+    font: 600 12px/1.4 system-ui, sans-serif;
+}
+
+td:last-child .edit {
+    background: #e4eaff;
+    color: #3446cd;
+}
+
+td:last-child .hapus {
+    background: #ffe4e8;
+    color: #be244d;
+}
+
+td:last-child .edit:hover {
+    background: #d2dcff;
+}
+
+td:last-child .hapus:hover {
+    background: #ffd4dc;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 24px 12px;
+    }
+
+    th,
+    td {
+        padding: 9px 7px;
+    }
+}
